@@ -1,0 +1,6 @@
+.venv/
+.venv.lnk
+__pycache__/
+.pytest_cache/
+report.html
+1test_demo - 1.py
