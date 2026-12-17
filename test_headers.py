@@ -1,5 +1,7 @@
+import pytest
 from utils.request_util import send_post
 
+@pytest.mark.smoke
 def test_request_with_headers(base_url):
 	#1.准备你的”通信证“（真实公司里，这是通过登录接口拿到的）
 	my_headers = {"Content-Type": "application/json", "Authorization": "Bearer fake_token_999"#这就是你的Token

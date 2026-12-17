@@ -1,5 +1,5 @@
 import pytest
-from utils.requests_util import send_get, send_post
+from utils.request_util import send_get, send_post
 
 @pytest.mark.parametrize("post_id", [1,2])
 def test_get_post_by_id(base_url, post_id):
