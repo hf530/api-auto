@@ -5,3 +5,4 @@ __pycache__/
 report.html
 1test_demo - 1.py
 *.db
+logs/
